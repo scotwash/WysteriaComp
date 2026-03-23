@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://dfa3v3ii1alkg"]
+
+[node name="Creature_Background" type="Sprite2D"]

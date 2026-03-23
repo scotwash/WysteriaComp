@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://e82cxm80j3wh"]
+
+[node name="Animated_Creature" type="AnimatedSprite2D"]

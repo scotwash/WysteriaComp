@@ -30,3 +30,5 @@ text = "Start"
 layout_mode = 2
 text = "Quit
 "
+
+[connection signal="pressed" from="VBoxContainer/StartButton" to="." method="_on_start_button_pressed"]

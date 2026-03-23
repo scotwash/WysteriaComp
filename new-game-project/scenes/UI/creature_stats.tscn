@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bb1dssej8v6n2"]
+
+[node name="Creature_Stats" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 129.0
+offset_top = -68.0
+offset_right = 129.0
+offset_bottom = -68.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 700.0
+offset_top = 96.0
+offset_right = 740.0
+offset_bottom = 136.0
+scale = Vector2(15.5438, 1.67171)
+
+[node name="FoodButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="Habitat" type="Button" parent="VBoxContainer"]
+layout_mode = 2
