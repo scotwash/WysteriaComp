@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://wcncvuyqibgi"]
 
-[node name="Label" type="Control"]
+[node name="Label" type="Control" unique_id=67801107]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -8,10 +8,15 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="RichTextLabel" type="RichTextLabel" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1884774570]
 layout_mode = 0
-offset_left = 24.0
-offset_top = 550.0
-offset_right = 64.0
-offset_bottom = 590.0
-scale = Vector2(27.6627, 2.3205)
+offset_left = 3.0
+offset_top = 508.0
+offset_right = 1153.0
+offset_bottom = 644.0
+color = Color(0.45554405, 0.3233224, 0.12763405, 1)
+
+[node name="Label" type="RichTextLabel" parent="ColorRect" unique_id=2083997030]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0

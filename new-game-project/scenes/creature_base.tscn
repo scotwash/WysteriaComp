@@ -1,25 +1,29 @@
-[gd_scene load_steps=6 format=3 uid="uid://b0cn445d1fadq"]
+[gd_scene format=3 uid="uid://b0cn445d1fadq"]
 
+[ext_resource type="Script" uid="uid://bv7eekdbgcn43" path="res://scripts/creature_base.gd" id="1_bro4m"]
 [ext_resource type="PackedScene" uid="uid://cca8u72pebpvs" path="res://scenes/UI/ui_arrows.tscn" id="1_paumt"]
 [ext_resource type="PackedScene" uid="uid://bb1dssej8v6n2" path="res://scenes/UI/creature_stats.tscn" id="2_i0d6m"]
 [ext_resource type="PackedScene" uid="uid://wcncvuyqibgi" path="res://scenes/UI/dialogue_box.tscn" id="3_pybco"]
 [ext_resource type="PackedScene" uid="uid://e82cxm80j3wh" path="res://scenes/creature_animated.tscn" id="4_hhgwv"]
 [ext_resource type="PackedScene" uid="uid://dfa3v3ii1alkg" path="res://scenes/creature_background.tscn" id="5_bro4m"]
 
-[node name="Creature_Base" type="Node2D"]
+[node name="Creature_Base" type="Node2D" unique_id=858250452]
+script = ExtResource("1_bro4m")
 
-[node name="UI_Arrows" parent="." instance=ExtResource("1_paumt")]
+[node name="UI_Arrows" parent="." unique_id=1102738462 instance=ExtResource("1_paumt")]
+offset_top = -56.0
+offset_bottom = -56.0
 
-[node name="Creature_Stats" parent="." instance=ExtResource("2_i0d6m")]
+[node name="Creature_Stats" parent="." unique_id=707674106 instance=ExtResource("2_i0d6m")]
 offset_left = 42.0
 offset_right = 42.0
 
-[node name="Label" parent="." instance=ExtResource("3_pybco")]
-offset_left = 563.0
-offset_top = 577.0
-offset_right = 563.0
-offset_bottom = 577.0
+[node name="Label" parent="." unique_id=386961218 instance=ExtResource("3_pybco")]
+offset_left = -8.0
+offset_top = -8.0
+offset_right = -8.0
+offset_bottom = -8.0
 
-[node name="AnimatedSprite2D" parent="." instance=ExtResource("4_hhgwv")]
+[node name="AnimatedSprite2D" parent="." unique_id=1689019105 instance=ExtResource("4_hhgwv")]
 
-[node name="Creature_Background" parent="." instance=ExtResource("5_bro4m")]
+[node name="Creature_Background" parent="." unique_id=1093072313 instance=ExtResource("5_bro4m")]

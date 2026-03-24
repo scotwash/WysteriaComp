@@ -1,10 +1,10 @@
-[gd_scene load_steps=3 format=3 uid="uid://do4r05q3lk136"]
+[gd_scene format=3 uid="uid://do4r05q3lk136"]
 
 [ext_resource type="Script" uid="uid://brib50s0ljqov" path="res://scripts/menu.gd" id="1_yqeox"]
 
 [sub_resource type="Theme" id="Theme_vjb58"]
 
-[node name="Menu" type="Control"]
+[node name="Menu" type="Control" unique_id=806925242]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,7 +13,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_yqeox")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=33631591]
 layout_mode = 0
 offset_left = 209.0
 offset_top = 284.0
@@ -21,14 +21,15 @@ offset_right = 929.0
 offset_bottom = 350.0
 theme = SubResource("Theme_vjb58")
 
-[node name="StartButton" type="Button" parent="VBoxContainer"]
+[node name="StartButton" type="Button" parent="VBoxContainer" unique_id=1377186712]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Start"
 
-[node name="QuitButton" type="Button" parent="VBoxContainer"]
+[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=884169110]
 layout_mode = 2
 text = "Quit
 "
 
 [connection signal="pressed" from="VBoxContainer/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

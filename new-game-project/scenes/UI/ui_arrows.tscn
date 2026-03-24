@@ -1,31 +1,39 @@
-[gd_scene load_steps=3 format=3 uid="uid://cca8u72pebpvs"]
+[gd_scene format=3 uid="uid://cca8u72pebpvs"]
 
 [ext_resource type="Texture2D" uid="uid://ccr05yk00ob1u" path="res://imgs/ui/Arrow_L.jpg" id="1_6j32y"]
 [ext_resource type="Texture2D" uid="uid://vtvp48nm3fqx" path="res://imgs/ui/Arrow_R.jpg" id="2_ac3rg"]
 
-[node name="UI_Arrows" type="Control"]
+[node name="UI_Arrows" type="Control" unique_id=2093038606]
 layout_mode = 3
 anchors_preset = 0
 
-[node name="HSplitContainer" type="HSplitContainer" parent="."]
+[node name="Button" type="Button" parent="." unique_id=1615300484]
 layout_mode = 0
-offset_left = 152.0
-offset_top = 352.0
-offset_right = 577.0
-offset_bottom = 424.0
-scale = Vector2(2.85987, 2.08308)
-split_offset = 200
+offset_top = 368.0
+offset_right = 200.0
+offset_bottom = 440.0
+icon = ExtResource("1_6j32y")
+flat = true
+
+[node name="Button2" type="Button" parent="." unique_id=412295788]
+layout_mode = 0
+offset_left = 1080.0
+offset_top = 368.0
+offset_right = 1505.0
+offset_bottom = 440.0
+icon = ExtResource("2_ac3rg")
+flat = true
+
+[node name="HSplitContainer" type="HSplitContainer" parent="." unique_id=748243292]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 352.00003
+offset_right = 801.0
+offset_bottom = 424.00003
+scale = Vector2(1.3741829, 0.557745)
+split_offsets = PackedInt32Array(200)
 dragging_enabled = false
 drag_area_margin_begin = 210
 drag_area_margin_end = 45
 drag_area_offset = 395
-
-[node name="Button" type="Button" parent="HSplitContainer"]
-layout_mode = 2
-icon = ExtResource("1_6j32y")
-flat = true
-
-[node name="Button2" type="Button" parent="HSplitContainer"]
-layout_mode = 2
-icon = ExtResource("2_ac3rg")
-flat = true
+split_offset = 200
